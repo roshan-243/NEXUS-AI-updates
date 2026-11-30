@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/roshan-243/NEXUS-AI-updates/releases/download/v1.0.2/NEXUS-AI-1.0.2-signed.apk",
-  "sha256": "18fa08d3f1cd879f710b728983d23406ec50791c8d279e3107e01fefc38ff337",
+  "latestVersionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/roshan-243/NEXUS-AI-updates/releases/download/v1.0.3/NEXUS-AI-1.0.3-signed.apk",
+  "sha256": "6fb268b05dded2ff8b4bdd1b0dbf69807bfd305094364b7c89087cada37d613f",
   "signingCertificateSha256": "4211140bd063356a912ab923e3fc8128548f05112846c51604225346b1cd0b3a",
-  "releaseNotes": "Secure GitHub update checker with APK checksum and signing-certificate verification."
+  "releaseNotes": "Weekly network-aware update checks with notification-only background behavior."
 }
